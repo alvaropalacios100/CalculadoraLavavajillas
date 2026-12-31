@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#118C94">
+  <meta name="description" content="Calcula cuándo programar tu lavavajillas para que termine justo a la hora deseada.">
+  <title>Lavavajillas · Calcular retraso</title>
+  <link rel="icon" href="icons/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <img src="icons/logo.svg" class="logo" alt="Icono de un lavavajillas" width="48" height="48">
+      <div>
+        <h1>Lavavajillas</h1>
+        <p>Calcula el retraso de inicio.</p>
+      </div>
+    </header>
+
+    <section class="panel" aria-label="Calculadora">
+      <div class="fields">
+        <label for="actual">Hora actual
+          <input id="actual" type="time" required>
+        </label>
+        <label for="objetivo">Hora de finalización
+          <input id="objetivo" type="time" value="10:00" required>
+        </label>
+      </div>
+      <button id="ahora" type="button" class="text-btn">Usar la hora de ahora</button>
+      <fieldset class="days">
+        <legend>¿Cuándo quieres que termine?</legend>
+        <label class="day-option"><input type="radio" name="dia" value="hoy" checked><span>Hoy</span></label>
+        <label class="day-option"><input type="radio" name="dia" value="manana"><span>Mañana</span></label>
+      </fieldset>
+      <p class="duration">Duración del programa: <strong>4 horas</strong></p>
+    </section>
+
+    <section class="result" aria-live="polite" aria-atomic="true" id="resultado">
+      <p class="result-heading">Retraso que debes poner</p>
+      <p class="large-number" id="cantidad">—</p>
+      <p class="result-desc" id="detalle">Selecciona las horas para ver el resultado.</p>
+    </section>
+    <p class="alternativas" id="alternativas"></p>
+
+    <footer>
+      <button id="instalar" type="button" class="install" hidden>Instalar aplicación</button>
+      <p id="ayudaInstalacion">Para instalarla: abre esta web en Chrome y usa el menú <strong>⋮ → Instalar aplicación</strong> o <strong>Añadir a pantalla de inicio</strong>.</p>
+    </footer>
+  </main>
+</body>
+</html>

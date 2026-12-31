@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Lavavajillas · Calculadora de retraso",
+  "short_name": "Lavavajillas",
+  "description": "Calcula cuántas horas de retraso debes programar.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8faf9",
+  "theme_color": "#118C94",
+  "icons": [
+    {"src":"icons/icon-192.png","type":"image/png","sizes":"192x192","purpose":"any"},
+    {"src":"icons/icon-512.png","type":"image/png","sizes":"512x512","purpose":"any"}
+  ]
+}
