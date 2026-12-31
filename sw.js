@@ -1,5 +1,5 @@
-const CACHE = 'lavavajillas-minimal-v1';
-const FILES = ['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./icons/logo.svg','./icons/icon-32.png','./icons/icon-192.png','./icons/icon-512.png'];
+const CACHE = 'lavavajillas-minimal-v2-flat';
+const FILES = ['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./logo.svg','./icon-32.png','./icon-192.png','./icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
   self.skipWaiting();

@@ -10,7 +10,7 @@
   "background_color": "#f8faf9",
   "theme_color": "#118C94",
   "icons": [
-    {"src":"icons/icon-192.png","type":"image/png","sizes":"192x192","purpose":"any"},
-    {"src":"icons/icon-512.png","type":"image/png","sizes":"512x512","purpose":"any"}
+    {"src":"icon-192.png","type":"image/png","sizes":"192x192","purpose":"any"},
+    {"src":"icon-512.png","type":"image/png","sizes":"512x512","purpose":"any"}
   ]
 }

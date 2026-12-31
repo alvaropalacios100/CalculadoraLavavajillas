@@ -16,3 +16,9 @@ Calculadora sencilla de retraso de inicio, para un ciclo de **4 horas**.
 - Después de la primera carga online, el service worker permite usarla sin conexión.
 
 No necesita servidor, dependencias, cuentas ni claves.
+
+## Importante: Todos los archivos están al mismo nivel
+
+Esta versión no usa carpetas. En GitHub sube directamente, en la raíz del repositorio, `index.html`, `styles.css`, `app.js`, `manifest.webmanifest`, `sw.js`, `logo.svg`, `icon-32.png`, `icon-192.png` e `icon-512.png`. No cambies sus nombres.
+
+Si habías publicado la versión anterior, sustituye los archivos y vuelve a cargar la web una vez publicada; en algunos móviles puede ser necesario cerrar y abrir de nuevo la PWA para actualizar la caché.
